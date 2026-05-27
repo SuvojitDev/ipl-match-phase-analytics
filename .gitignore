@@ -1,0 +1,17 @@
+# Ignore the 72MB raw data file
+*.csv
+
+# Ignore the Python virtual environment
+venv/
+env/
+ENV/
+
+# Ignore Python cache files
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Ignore local editor settings
+.vscode/
+.idea/
